@@ -1,0 +1,31 @@
+{
+  "name": "taured-mystery-video",
+  "version": "1.0.0",
+  "description": "Cinematic Marathi mystery documentary video about The Man from Taured (1954), built with Remotion.",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "start": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render TauredMystery out/taured-mystery-marathi.mp4 --codec=h264 --crf=20 --concurrency=4",
+    "render:still": "remotion still TauredMystery out/thumbnail.png --frame=90",
+    "voice": "python3 generate_voice.py",
+    "bgm": "python3 generate_bgm.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "@remotion/google-fonts": "4.0.242",
+    "@remotion/media-utils": "4.0.242",
+    "@remotion/transitions": "4.0.242",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  }
+}
